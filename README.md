@@ -1,3 +1,5 @@
+**English** · [繁體中文](README.zh-TW.md)
+
 # Reaction Time Duel
 ## This project was selected for the Hanze Open Day showcase! Yipee!
 <img width="2048" height="1536" alt="IMG_2032" src="removed-image" />
