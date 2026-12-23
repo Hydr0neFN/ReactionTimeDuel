@@ -90,7 +90,7 @@ ReactionTimeDuel/
 
 ## 測試
 
-`python tools/rtd.py test` 會編譯並執行 PC 上的測試。`tools/run_tests.py` 用 PC 的 g++ 加上 `-std=c++11 -Wall -Wextra -Werror` 編譯 `shared/rtd_core/src` 和 `tests/`，再執行 `.pio_native` 裡的執行檔。macOS 上的 Apple clang 會卡在 `tests/sim.h` 的一個 `-Wunused-private-field` 警告；拿掉 `-Werror` 後 29 個測試全過。
+`python tools/rtd.py test` 會編譯並執行 PC 上的測試。`tools/run_tests.py` 用 PC 的 g++ 或 clang++ 加上 `-std=c++11 -Wall -Wextra -Werror` 編譯 `shared/rtd_core/src` 和 `tests/`，再執行 `.pio_native` 裡的執行檔。CI 也跑同一個指令：Ubuntu 上用 g++ 和 clang++，macOS 上用 Apple clang。
 
 模擬器把真正的遊戲核心接上假的硬體介面：虛擬時鐘精準到微秒；無線電模型能對每條連線設定封包遺失率，會有 0..3 ms 的延遲抖動，還會送出重複封包；另外有四個 `StickLogic`，各配一個照腳本操作的玩家，再加一個 `HostGame` 和一個 `DisplayLink`。
 

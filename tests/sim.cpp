@@ -98,7 +98,6 @@ struct Sim::DispImpl : public DisplayPorts {
 
 Sim::Sim(uint32_t seed, uint64_t startUs)
     : nowUs_(startUs),
-      seed_(seed),
       rng_(seed ? seed : 1u),
       displayLoss_(0),
       dupPercent_(0),

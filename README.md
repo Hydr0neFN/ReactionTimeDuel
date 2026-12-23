@@ -91,7 +91,7 @@ python tools/rtd.py audio --port COM5        # the host's MP3 files
 python tools/rtd.py test                     # game core tests on the PC
 ```
 
-The simulator drives the real game core with a virtual clock and a lossy radio: 29 tests, 723,242 checks, including 2000 fuzzed games. It does not test touch, LEDs, audio or OTA. [Build, flash and test](docs/build.md) has the full commands and the macOS compiler caveat.
+The simulator drives the real game core with a virtual clock and a lossy radio: 29 tests, 723,242 checks, including 2000 fuzzed games. It does not test touch, LEDs, audio or OTA. [Build, flash and test](docs/build.md) has the full commands.
 
 ## Before a public event
 

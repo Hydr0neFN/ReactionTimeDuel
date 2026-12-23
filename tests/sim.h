@@ -158,7 +158,6 @@ private:
   uint32_t randn(uint32_t n);
 
   uint64_t nowUs_;
-  uint32_t seed_;
   uint32_t rng_;
 
   uint8_t  hostToStickLoss_[SIM_STICKS];

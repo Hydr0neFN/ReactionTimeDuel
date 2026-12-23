@@ -90,7 +90,7 @@ ReactionTimeDuel/
 
 ## Tests
 
-`python tools/rtd.py test` builds and runs the native test suite. `tools/run_tests.py` compiles `shared/rtd_core/src` and `tests/` with a native g++ using `-std=c++11 -Wall -Wextra -Werror`, then runs the binary from `.pio_native`. Apple clang on macOS stops on one `-Wunused-private-field` warning in `tests/sim.h`; without `-Werror` all 29 tests pass there.
+`python tools/rtd.py test` builds and runs the native test suite. `tools/run_tests.py` compiles `shared/rtd_core/src` and `tests/` with a native g++ or clang++ using `-std=c++11 -Wall -Wextra -Werror`, then runs the binary from `.pio_native`. CI runs the same command with g++ and clang++ on Ubuntu and with Apple clang on macOS.
 
 The simulator links the real game core with fake ports: a virtual clock with microsecond event resolution, a radio with per-link loss, 0..3 ms jitter and duplicates, four `StickLogic` instances with scripted players, one `HostGame` and one `DisplayLink`.
 

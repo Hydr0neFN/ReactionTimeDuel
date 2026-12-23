@@ -91,7 +91,7 @@ python tools/rtd.py audio --port COM5        # the host's MP3 files
 python tools/rtd.py test                     # game core tests on the PC
 ```
 
-模擬器用虛擬時鐘和會掉包的無線電去跑真正的遊戲核心：29 個測試、723,242 個檢查點，其中包含 2000 場 fuzz。觸控、LED、音效和 OTA 不在測試範圍。完整指令和 macOS 編譯器的注意事項見[編譯、燒錄與測試](docs/build.zh-TW.md)。
+模擬器用虛擬時鐘和會掉包的無線電去跑真正的遊戲核心：29 個測試、723,242 個檢查點，其中包含 2000 場 fuzz。觸控、LED、音效和 OTA 不在測試範圍。完整指令見[編譯、燒錄與測試](docs/build.zh-TW.md)。
 
 ## 公開活動前
 
